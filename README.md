@@ -2,6 +2,12 @@
 
 bonsai is a full-stack, minimalist client and project workspace built with Next.js (App Router, TypeScript, Tailwind CSS), Node.js, Express.js, and MongoDB with Mongoose. It centralizes client relationships, project scopes, task tracking, deliverable approvals, payment invoicing, and real-time dashboard analytics.
 
+## Live Links & API Docs
+
+- **Frontend**: https://bonsai-next-project07.vercel.app/
+- **Backend**: https://bonsai-0m0r.onrender.com
+- **Postman / API Docs**: https://bonsai.docs.buildwithfern.com
+
 ---
 
 ## 1. Project Architecture & Folder Structure
